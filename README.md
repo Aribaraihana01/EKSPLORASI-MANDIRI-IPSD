@@ -619,8 +619,6 @@ print("cos(a)  =", np.cos(a))        # cosinus
 
 
 
-*kurang np.fromfile, np.genfromtxt,np.
-loadtxt, np.random.rand
 
 
 
